@@ -12,10 +12,8 @@ const app = express();
 
 // Middleware
 app.use(bodyParser.json());
-app.use(cors({
-     origin: 'https://fin-nest-nine.vercel.app',
-     credentials: true
-   }));
+app.use(cors());
+
 app.get('/', (req, res) => {
   res.send('Server is running!');
 });
