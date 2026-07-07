@@ -44,7 +44,7 @@ const Dashboard = () => {
   const StatCard = ({ label, value, sub, tone }) => {
     const colors = {
       ink: { text: '#2B2B28', bar: '#1F3A2E' },
-      gold: { text: '#C9A227', bar: '#C9A227' },
+      gold: { text: '#27c92c', bar: '#27c95d' },
       rust: { text: '#A63D40', bar: '#A63D40' },
     }
     const c = colors[tone]
